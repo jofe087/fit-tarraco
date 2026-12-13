@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activitats i Horaris | Fit Tarraco</title>
+    <meta name="description" content="Consulta les nostres classes dirigides de Crossfit, Boxa i Spinning i els horaris setmanals a Fit Tarraco.">
+    <link rel="stylesheet" href="css/estils.css">
+</head>
+<body>
+
+    <header class="capcalera">
+        <div class="contenidor nav-flex">
+            <a href="index.html" class="logo">FIT <span>TARRACO</span></a>
+            <nav aria-label="Menú principal">
+                <ul class="menu">
+                    <li><a href="index.html">Inici</a></li>
+                    <li><a href="activitats.html" class="actiu">Activitats</a></li>
+                    <li><a href="nosaltres.html">Sobre nosaltres</a></li>
+                    <li><a href="contacte.html">Contacte</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="capcalera-pagina">
+            <div class="contenidor">
+                <h1>Activitats i Horaris</h1>
+                <p>Sessions dirigides per a tots els nivells en grups reduïts.</p>
+            </div>
+        </section>
+
+        <!-- Bloc 1: Crossfit amb vídeo de fons -->
+        <section id="crossfit" class="bloc-activitat">
+            <video autoplay muted loop playsinline poster="img/card-crossfit.jpg" onloadedmetadata="this.playbackRate = 1.8;">
+                <source src="img/crossfit.mp4" type="video/mp4">
+            </video>
+            <div class="hero-fosc"></div>
+            <div class="contenidor activitat-contingut">
+                <h2>Crossfit</h2>
+                <p>Entrenament funcional constantment variat i executat a alta intensitat. Combinem halterofília, gimnàstics i exercicis metabòlics per millorar la teva força i resistència global.</p>
+                <a href="contacte.html" class="boto-principal">Provar classe de Crossfit</a>
+            </div>
+        </section>
+
+        <!-- Bloc 2: Boxa amb vídeo de fons -->
+        <section id="boxa" class="bloc-activitat">
+            <video autoplay muted loop playsinline poster="img/card-boxa.jpg" onloadedmetadata="this.playbackRate = 1.1;">
+                <source src="img/boxa.mp4" type="video/mp4">
+            </video>
+            <div class="hero-fosc"></div>
+            <div class="contenidor activitat-contingut">
+                <h2>Boxa</h2>
+                <p>Aprèn la tècnica de colpeig, desplaçaments i defensa sense contacte directe obligatori. Una activitat ideal per millorar la coordinació, agilitat i eliminar l'estrès diari.</p>
+                <a href="contacte.html" class="boto-principal">Provar classe de Boxa</a>
+            </div>
+        </section>
+
+        <!-- Bloc 3: Spinning amb vídeo de fons -->
+        <section id="spinning" class="bloc-activitat">
+            <video autoplay muted loop playsinline poster="img/card-spinning.jpg" onloadedmetadata="this.playbackRate = 2.2;">
+                <source src="img/spinning.mp4" type="video/mp4">
+            </video>
+            <div class="hero-fosc"></div>
+            <div class="contenidor activitat-contingut">
+                <h2>Spinning</h2>
+                <p>Ciclisme indoor sobre bicicletes d'última generació amb sessió de llums i música motivadora. Treballa la teva capacitat cardiovascular i crema calories al teu propi ritme.</p>
+                <a href="contacte.html" class="boto-principal">Provar classe de Spinning</a>
+            </div>
+        </section>
+
+        <!-- Taula d'horaris setmanals -->
+        <section class="seccio contenidor">
+            <h2>Horari Setmanal</h2>
+            <p class="subtitol">Tria la franja horària que millor s'adapti a la teva rutina.</p>
+            
+            <div class="taula-responsiva">
+                <table class="taula-horaris">
+                    <caption>Horari de classes dirigides - Temporada 2026</caption>
+                    <thead>
+                        <tr>
+                            <th>Franja Horària</th>
+                            <th>Dilluns</th>
+                            <th>Dimarts</th>
+                            <th>Dimecres</th>
+                            <th>Dijous</th>
+                            <th>Divendres</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>08:00 - 09:00</strong></td>
+                            <td>Crossfit</td>
+                            <td>Spinning</td>
+                            <td>Crossfit</td>
+                            <td>Spinning</td>
+                            <td>Crossfit</td>
+                        </tr>
+                        <tr>
+                            <td><strong>10:00 - 11:00</strong></td>
+                            <td>Boxa</td>
+                            <td>Crossfit</td>
+                            <td>Boxa</td>
+                            <td>Crossfit</td>
+                            <td>Spinning</td>
+                        </tr>
+                        <tr>
+                            <td><strong>17:30 - 18:30</strong></td>
+                            <td>Spinning</td>
+                            <td>Boxa</td>
+                            <td>Spinning</td>
+                            <td>Boxa</td>
+                            <td>Crossfit</td>
+                        </tr>
+                        <tr>
+                            <td><strong>19:00 - 20:00</strong></td>
+                            <td>Crossfit</td>
+                            <td>Crossfit</td>
+                            <td>Boxa</td>
+                            <td>Spinning</td>
+                            <td>Boxa</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+                <!-- Quotes informatives del gimnàs -->
+        <section class="seccio-fosca">
+            <div class="contenidor">
+                <h2>Quotes i Tarifes</h2>
+                <p class="subtitol">Sense matrícula ni permanència. Tria l'opció que millor s'adapti a tu.</p>
+                
+                <div class="graella-targetes">
+                    <article class="targeta-tarifa">
+                        <h3>Sessió Solta</h3>
+                        <p class="preu">8 &euro; <span>/ sessió</span></p>
+                        <ul>
+                            <li>Accés a 1 classe dirigida</li>
+                            <li>Ús de vestidors i dutxes</li>
+                            <li>Ideal per a dies puntuals</li>
+                        </ul>
+                        <a href="contacte.html" class="boto-principal">Reservar dia</a>
+                    </article>
+
+                    <article class="targeta-tarifa destacada">
+                        <h3>Quota Il·limitada</h3>
+                        <p class="preu">45 &euro; <span>/ mes</span></p>
+                        <ul>
+                            <li>Classes dirigides il·limitades</li>
+                            <li>Accés lliure a la sala de força</li>
+                            <li>Seguiment inicial amb entrenador</li>
+                        </ul>
+                        <a href="contacte.html" class="boto-principal">Provar gratis</a>
+                    </article>
+
+                    <article class="targeta-tarifa">
+                        <h3>Quota Matins</h3>
+                        <p class="preu">29 &euro; <span>/ mes</span></p>
+                        <ul>
+                            <li>Accés de 07:00 a 15:00 h</li>
+                            <li>Classes dirigides de matí incloses</li>
+                            <li>Accés a sala de pes lliure</li>
+                        </ul>
+                        <a href="contacte.html" class="boto-principal">Més informació</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="peu">
+        <div class="contenidor peu-grid">
+            <div>
+                <h3>FIT TARRACO</h3>
+                <p>Rambla Nova, 45, 43003 Tarragona</p>
+                <p>Telèfon: <a href="tel:877547632">877 54 76 32</a></p>
+                <p>Correu: <a href="mailto:info@fittarraco.cat">info@fittarraco.cat</a></p>
+            </div>
+            <div>
+                <h4>Navegació</h4>
+                <ul>
+                    <li><a href="index.html">Inici</a></li>
+                    <li><a href="activitats.html">Activitats i Horaris</a></li>
+                    <li><a href="nosaltres.html">Sobre nosaltres</a></li>
+                    <li><a href="contacte.html">Contacte</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Informació legal</h4>
+                <ul>
+                    <li><a href="privadesa.html">Política de privadesa</a></li>
+                </ul>
+                <p class="credits">Recursos visuals: Pexels / Pixabay (Llicència lliure)</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Fit Tarraco. Tots els drets reservats.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

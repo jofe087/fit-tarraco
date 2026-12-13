@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <!-- Metadades bàsiques i SEO -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacte i Reserva | Fit Tarraco</title>
+    <meta name="description" content="Contacta amb Fit Tarraco o reserva la teva primera sessió d'entrenament gratuïta a Tarragona.">
+    <link rel="stylesheet" href="css/estils.css">
+</head>
+<body>
+
+    <!-- Capçalera i menú de navegació -->
+    <header class="capcalera">
+        <div class="contenidor nav-flex">
+            <a href="index.html" class="logo">FIT <span>TARRACO</span></a>
+            <nav aria-label="Menú principal">
+                <ul class="menu">
+                    <li><a href="index.html">Inici</a></li>
+                    <li><a href="activitats.html">Activitats</a></li>
+                    <li><a href="nosaltres.html">Sobre nosaltres</a></li>
+                    <li><a href="contacte.html" class="actiu">Contacte</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Títol de la pàgina -->
+        <section class="capcalera-pagina">
+            <div class="contenidor">
+                <h1>Contacta amb nosaltres</h1>
+                <p>Demana la teva sessió de prova gratuïta sense cap compromís.</p>
+            </div>
+        </section>
+
+        <section class="seccio contenidor bloc-contacte">
+            <!-- Dades de contacte etiquetades amb Microdata Schema.org -->
+            <div class="info-contacte" itemscope itemtype="https://schema.org">
+                <h2>On som</h2>
+                <p>Vine a visitar les nostres instal·lacions o posa't en contacte amb el nostre equip:</p>
+                
+                <div class="dades-gimnas">
+                    <p><strong>Centre:</strong> <span itemprop="name">Fit Tarraco</span></p>
+                    <p itemprop="address" itemscope itemtype="https://schema.org">
+                        <strong>Adreça:</strong> 
+                        <span itemprop="streetAddress">Rambla Nova, 45</span>, 
+                        <span itemprop="postalCode">43003</span> 
+                        <span itemprop="addressLocality">Tarragona</span>
+                    </p>
+                    <p><strong>Telèfon:</strong> <a href="tel:877547632" itemprop="telephone">877 54 76 32</a></p>
+                    <p><strong>Correu:</strong> <a href="mailto:info@fittarraco.cat" itemprop="email">info@fittarraco.cat</a></p>
+                </div>
+
+                <h3>Horari d'obertura</h3>
+                <ul class="llista-horari">
+                    <li><strong>Dilluns a Divendres:</strong> 07:00 - 22:00</li>
+                    <li><strong>Dissabtes:</strong> 09:00 - 14:00</li>
+                    <li><strong>Diumenges:</strong> Tancat</li>
+                </ul>
+            </div>
+
+            <!-- Formulari de contacte i reserva -->
+            <div class="caixa-formulari">
+                <h2>Reserva la teva sessió gratuïta</h2>
+                <form action="#" method="post">
+                    <fieldset>
+                        <legend>Dades personals i reserva</legend>
+
+                        <label for="nom">Nom complet *</label>
+                        <input type="text" id="nom" name="nom" placeholder="Escriu el teu nom" required>
+
+                        <label for="correu">Correu electrònic *</label>
+                        <input type="email" id="correu" name="correu" placeholder="nom@exemple.com" required>
+
+                        <label for="telefon">Telèfon de contacte</label>
+                        <input type="tel" id="telefon" name="telefon" placeholder="600 00 00 00">
+
+                        <label for="activitat">Quina activitat vols provar? *</label>
+                        <select id="activitat" name="activitat" required>
+                            <option value="">-- Selecciona una opció --</option>
+                            <option value="crossfit">Crossfit</option>
+                            <option value="boxa">Boxa</option>
+                            <option value="spinning">Spinning</option>
+                            <option value="general">Visita general a les instal·lacions</option>
+                        </select>
+
+                        <label for="missatge">Missatge o preferència horària</label>
+                        <textarea id="missatge" name="missatge" rows="4" placeholder="Indica'ns quin dia i hora et va millor..."></textarea>
+
+                        <!-- Casella obligatòria de consentiment RGPD -->
+                        <div class="grup-checkbox">
+                            <input type="checkbox" id="privadesa" name="privadesa" required>
+                            <label for="privadesa">He llegit i accepto la <a href="privadesa.html" target="_blank">Política de privadesa</a> per al tractament de les meves dades. *</label>
+                        </div>
+
+                        <button type="submit" class="boto-principal">Enviar sol·licitud</button>
+                    </fieldset>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Peu de pàgina -->
+    <footer class="peu">
+        <div class="contenidor peu-grid">
+            <div>
+                <h3>FIT TARRACO</h3>
+                <p>Rambla Nova, 45, 43003 Tarragona</p>
+                <p>Telèfon: <a href="tel:877547632">877 54 76 32</a></p>
+                <p>Correu: <a href="mailto:info@fittarraco.cat">info@fittarraco.cat</a></p>
+            </div>
+            <div>
+                <h4>Navegació</h4>
+                <ul>
+                    <li><a href="index.html">Inici</a></li>
+                    <li><a href="activitats.html">Activitats i Horaris</a></li>
+                    <li><a href="nosaltres.html">Sobre nosaltres</a></li>
+                    <li><a href="contacte.html">Contacte</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Informació legal</h4>
+                <ul>
+                    <li><a href="privadesa.html">Política de privadesa</a></li>
+                </ul>
+                <p class="credits">Recursos visuals: Pexels / Pixabay (Llicència lliure)</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Fit Tarraco. Tots els drets reservats.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
