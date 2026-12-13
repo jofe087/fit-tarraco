@@ -1,0 +1,662 @@
+/* =========================================
+   1. ESTILS GENERALS I REINICI BÀSIC
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F4F4F9;
+    color: #222222;
+    line-height: 1.6;
+    animation: apareixer 0.5s ease-in;
+}
+
+/* Transició suau d'entrada entre pàgines */
+@keyframes apareixer {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.contenidor {
+    width: 90%;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* =========================================
+   2. CAPÇALERA I MENÚ DE NAVEGACIÓ
+   ========================================= */
+.capcalera {
+    background-color: #1A1A1D;
+    color: #FFFFFF;
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #E63946;
+}
+
+.nav-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #E63946;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.menu a:hover,
+.menu a.actiu {
+    background-color: #E63946;
+    color: #FFFFFF;
+}
+
+/* =========================================
+   3. PORTADA PRINCIPAL AMB VÍDEO DE FONS
+   ========================================= */
+.hero {
+    position: relative;
+    height: 75vh;
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #FFFFFF;
+    overflow: hidden;
+}
+
+.hero video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.hero-fosc {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 2;
+}
+
+.hero-contingut {
+    position: relative;
+    z-index: 3;
+    max-width: 750px;
+    padding: 20px;
+}
+
+.hero-contingut h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.hero-contingut p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Botons principals */
+.boto-principal,
+.boto-secundari {
+    display: inline-block;
+    background-color: #E63946;
+    color: #FFFFFF;
+    padding: 12px 26px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.boto-principal:hover,
+.boto-secundari:hover {
+    background-color: #C1121F;
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   4. SECCIONS, TARGETES I EFECTE ZOOM
+   ========================================= */
+.seccio {
+    padding: 60px 0;
+}
+
+.seccio-fosca {
+    background-color: #1A1A1D;
+    color: #FFFFFF;
+    padding: 60px 0;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.subtitol {
+    text-align: center;
+    color: #666666;
+    margin-bottom: 40px;
+}
+
+.seccio-fosca .subtitol {
+    color: #CCCCCC;
+}
+
+.graella-targetes {
+    display: flex;
+    gap: 25px;
+    justify-content: space-between;
+}
+
+.targeta {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    overflow: hidden;
+    flex: 1;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.targeta a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.targeta img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* Efecte zoom en passar el ratolí per sobre */
+.targeta:hover img {
+    transform: scale(1.08);
+}
+
+.targeta figcaption {
+    padding: 20px;
+}
+
+.targeta h3 {
+    color: #E63946;
+    margin-bottom: 8px;
+    font-size: 22px;
+}
+
+/* Blocs dobles (Text + Imatge) */
+.bloc-doble {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.text-bloc {
+    flex: 1;
+}
+
+.text-bloc h2 {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.text-bloc p {
+    margin-bottom: 15px;
+}
+
+.llista-avantatges {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.llista-avantatges li {
+    margin-bottom: 8px;
+}
+
+.imatge-bloc {
+    flex: 1;
+}
+
+.imatge-bloc img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* =========================================
+   5. PÀGINA ACTIVITATS, TAULA I SOBRE NOSALTRES
+   ========================================= */
+.capcalera-pagina {
+    background-color: #2B2D42;
+    color: #FFFFFF;
+    padding: 45px 0;
+    text-align: center;
+}
+
+.capcalera-pagina h1 {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.bloc-activitat {
+    position: relative;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    color: #FFFFFF;
+    overflow: hidden;
+    border-bottom: 4px solid #1A1A1D;
+}
+
+.bloc-activitat video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.activitat-contingut {
+    position: relative;
+    z-index: 3;
+    max-width: 650px;
+}
+
+.activitat-contingut h2 {
+    text-align: left;
+    font-size: 32px;
+    color: #E63946;
+    margin-bottom: 12px;
+}
+
+.activitat-contingut p {
+    margin-bottom: 20px;
+    font-size: 17px;
+}
+
+/* Taula d'horaris */
+.taula-responsiva {
+    overflow-x: auto;
+}
+
+.taula-horaris {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.taula-horaris caption {
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #555555;
+}
+
+.taula-horaris th,
+.taula-horaris td {
+    border: 1px solid #DDDDDD;
+    padding: 14px;
+    text-align: center;
+}
+
+.taula-horaris th {
+    background-color: #1A1A1D;
+    color: #FFFFFF;
+}
+
+.taula-horaris tr:nth-child(even) {
+    background-color: #F9F9FB;
+}
+
+/* Entrenadors */
+.graella-entrenadors {
+    display: flex;
+    gap: 30px;
+}
+
+.fitxa-entrenador {
+    background-color: #2B2D42;
+    border-radius: 8px;
+    overflow: hidden;
+    flex: 1;
+}
+
+.fitxa-entrenador img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.fitxa-entrenador figcaption {
+    padding: 20px;
+}
+
+.fitxa-entrenador .carrec {
+    color: #E63946;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* =========================================
+   6. CONTACTE, FORMULARI I PRIVADESA
+   ========================================= */
+.bloc-contacte {
+    display: flex;
+    gap: 40px;
+}
+
+.info-contacte {
+    flex: 1;
+}
+
+.info-contacte h2 {
+    text-align: left;
+}
+
+.dades-gimnas {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+    border-left: 4px solid #E63946;
+}
+
+.dades-gimnas p {
+    margin-bottom: 8px;
+}
+
+.llista-horari {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.caixa-formulari {
+    flex: 1.3;
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.caixa-formulari h2 {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+fieldset {
+    border: 1px solid #DDDDDD;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 8px;
+    color: #E63946;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #CCCCCC;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #E63946;
+}
+
+.grup-checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 18px 0;
+}
+
+.grup-checkbox input {
+    margin-top: 5px;
+}
+
+.grup-checkbox label {
+    margin: 0;
+    font-weight: normal;
+    font-size: 14px;
+}
+
+.text-legal h2 {
+    text-align: left;
+    font-size: 22px;
+    margin-top: 25px;
+    color: #E63946;
+}
+
+.text-legal ul {
+    margin: 10px 0 15px 25px;
+}
+
+/* =========================================
+   7. PEU DE PÀGINA I BANNER DE GALETES
+   ========================================= */
+.peu {
+    background-color: #1A1A1D;
+    color: #CCCCCC;
+    padding-top: 45px;
+}
+
+.peu-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding-bottom: 30px;
+}
+
+.peu h3,
+.peu h4 {
+    color: #FFFFFF;
+    margin-bottom: 12px;
+}
+
+.peu ul {
+    list-style: none;
+}
+
+.peu li {
+    margin-bottom: 6px;
+}
+
+.peu a {
+    color: #CCCCCC;
+    text-decoration: none;
+}
+
+.peu a:hover {
+    color: #E63946;
+}
+
+.credits {
+    font-size: 12px;
+    margin-top: 12px;
+    color: #888888;
+}
+
+.copyright {
+    background-color: #111113;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+
+.banner-cookies {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #2B2D42;
+    color: #FFFFFF;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    z-index: 200;
+}
+
+.banner-cookies a {
+    color: #FF8FA3;
+}
+
+.banner-cookies button {
+    background-color: #E63946;
+    color: #FFFFFF;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Targetes de tarifes */
+.targeta-tarifa {
+    background-color: #2B2D42;
+    color: #FFFFFF;
+    padding: 30px 20px;
+    border-radius: 8px;
+    flex: 1;
+    text-align: center;
+    border: 2px solid transparent;
+}
+
+.targeta-tarifa.destacada {
+    border-color: #E63946;
+}
+
+.targeta-tarifa h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.targeta-tarifa .preu {
+    font-size: 34px;
+    font-weight: bold;
+    color: #E63946;
+    margin-bottom: 20px;
+}
+
+.targeta-tarifa .preu span {
+    font-size: 15px;
+    color: #CCCCCC;
+    font-weight: normal;
+}
+
+.targeta-tarifa ul {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.targeta-tarifa li {
+    margin-bottom: 8px;
+    color: #DDDDDD;
+}
+
+
+/* =========================================
+   8. DISSENY RESPONSIVE (MÒBILS I TAULETES)
+   ========================================= */
+@media (max-width: 768px) {
+    .nav-flex,
+    .graella-targetes,
+    .bloc-doble,
+    .graella-entrenadors,
+    .bloc-contacte,
+    .peu-grid,
+    .banner-cookies {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .menu {
+        margin-top: 15px;
+        flex-wrap: wrap;
+justify-content: center;
+gap: 10px;
+}
+.hero-contingut h1 {
+font-size: 28px;
+}
+.text-bloc h2,
+.activitat-contingut h2,
+.info-contacte h2,
+.caixa-formulari h2 {
+text-align: center;
+}
+}
